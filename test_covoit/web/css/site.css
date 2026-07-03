@@ -1,0 +1,726 @@
+/* =========================================== */
+/* RESET ET STYLES DE BASE                     */
+/* =========================================== */
+
+/* Correction du padding pour navbar fixe */
+body {
+    padding-top: 70px;
+}
+
+main > .container {
+    padding: 20px 15px;
+}
+
+/* =========================================== */
+/* HEADER ET NAVIGATION                        */
+/* =========================================== */
+
+/* Header avec couleur orange */
+#header,
+.navbar.bg-carpooling-primary,
+.navbar-expand-md.bg-carpooling-primary,
+.navbar.fixed-top.bg-carpooling-primary {
+    background-color: #ffb74d !important;
+}
+
+/* Navigation */
+.navbar-nav {
+    display: flex;
+    flex-wrap: nowrap;
+}
+
+.navbar-nav > li {
+    white-space: nowrap;
+}
+
+/* =========================================== */
+/* FOOTER                                      */
+/* =========================================== */
+
+.footer {
+    background-color: #81c784 !important;
+    color: white !important;
+    padding: 20px 0;
+    margin-top: 40px;
+}
+
+.footer a {
+    color: white !important;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+
+/* =========================================== */
+/* PAGE D'ACCUEIL - SITE/INDEX.PHP             */
+/* =========================================== */
+
+/* Bannière Hero */
+.hero-banner {
+    background: linear-gradient(135deg, #ffb74d 0%, #81c784 100%) !important;
+    border-radius: 15px;
+    margin-bottom: 40px;
+    padding: 60px 0;
+    color: white;
+}
+
+.hero-banner h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.hero-banner .lead {
+    font-size: 1.5rem;
+    margin-bottom: 30px;
+    font-weight: 300;
+}
+
+.hero-button {
+    background-color: white !important;
+    color: #ffb74d !important;
+    border: 2px solid white !important;
+    padding: 12px 40px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.hero-button:hover {
+    background-color: transparent !important;
+    color: white !important;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Boîtes de statistiques */
+.stat-box {
+    background-color: white;
+    border: 2px solid #81c784;
+    border-radius: 10px;
+    padding: 25px 15px;
+    text-align: center;
+    margin-bottom: 20px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.stat-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+    border-color: #ffb74d;
+}
+
+.stat-box h2 {
+    color: #ffb74d;
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.stat-box p {
+    color: #343a40;
+    font-size: 1rem;
+    margin-bottom: 0;
+    font-weight: 500;
+}
+
+/* Cartes avantages */
+.advantage-card {
+    background-color: white;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    padding: 30px 20px;
+    text-align: center;
+    height: 100%;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.advantage-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    border-color: #81c784;
+}
+
+.advantage-card .display-4 {
+    color: #ffb74d;
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+}
+
+.advantage-card h4 {
+    color: #343a40;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.advantage-card p {
+    color: #6c757d;
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+/* Section Comment ça marche */
+.how-it-works-section {
+    background-color: #f8f9fa;
+    padding: 60px 0;
+    border-radius: 15px;
+    margin: 40px 0;
+}
+
+.how-it-works-section h2 {
+    color: #343a40;
+    margin-bottom: 40px;
+    font-weight: 700;
+}
+
+.step-number {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, #ffb74d 0%, #ff9800 100%);
+    color: white;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 10px rgba(255, 183, 77, 0.3);
+}
+
+/* Cartes témoignages */
+.testimonial-card {
+    background-color: white;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    padding: 25px;
+    height: 100%;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.testimonial-card:hover {
+    border-color: #81c784;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+.testimonial-card .card-text {
+    font-style: italic;
+    color: #555;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.testimonial-card .blockquote-footer {
+    color: #81c784;
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+/* Section Call to Action */
+.cta-section {
+    padding: 60px 0;
+    text-align: center;
+}
+
+.cta-section h3 {
+    color: #343a40;
+    margin-bottom: 30px;
+    font-weight: 700;
+}
+
+.cta-button {
+    background: linear-gradient(135deg, #ffb74d 0%, #ff9800 100%) !important;
+    border: none !important;
+    color: white !important;
+    padding: 15px 50px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(255, 183, 77, 0.4);
+}
+
+.cta-button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 25px rgba(255, 183, 77, 0.6);
+}
+
+/* =========================================== */
+/* RESPONSIVE POUR LA PAGE D'ACCUEIL           */
+/* =========================================== */
+
+@media (max-width: 768px) {
+    .hero-banner {
+        padding: 40px 15px;
+        margin-bottom: 30px;
+    }
+    
+    .hero-banner h1 {
+        font-size: 2.5rem;
+    }
+    
+    .hero-banner .lead {
+        font-size: 1.2rem;
+    }
+    
+    .hero-button {
+        padding: 10px 30px;
+        font-size: 1.1rem;
+    }
+    
+    .stat-box h2 {
+        font-size: 2rem;
+    }
+    
+    .advantage-card {
+        margin-bottom: 20px;
+        padding: 20px 15px;
+    }
+    
+    .advantage-card .display-4 {
+        font-size: 2.5rem;
+    }
+    
+    .how-it-works-section {
+        padding: 40px 15px;
+    }
+    
+    .step-number {
+        width: 50px;
+        height: 50px;
+        font-size: 1.5rem;
+    }
+    
+    .cta-section {
+        padding: 40px 15px;
+    }
+    
+    .cta-button {
+        padding: 12px 35px;
+        font-size: 1.1rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero-banner h1 {
+        font-size: 2rem;
+    }
+    
+    .hero-banner .lead {
+        font-size: 1rem;
+    }
+    
+    .stat-box {
+        padding: 20px 10px;
+    }
+    
+    .stat-box h2 {
+        font-size: 1.8rem;
+    }
+}
+
+/* =========================================== */
+/* PAGE DE RECHERCHE PRINCIPALE                */
+/* =========================================== */
+
+.site-index-covoiturage-v2 {
+    background-color: #f8f9fa;
+    padding: 30px 20px;
+}
+
+/* Illustration */
+.illustration-covoiturage-header {
+    width: 100%;
+    max-width: 600px;
+    height: 250px;
+    margin: 0 auto 20px;
+    border: 3px solid #81c784;
+    border-radius: 12px;
+    padding: 10px;
+}
+
+.image-covoit-placeholder {
+    width: 100%;
+    height: 100%;
+    background: url('./covoit.png') no-repeat center/contain;
+}
+
+/* Formulaire */
+.form-container-v2 {
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    border: 3px solid #81c784;
+    max-width: 650px;
+    margin: 20px auto 0;
+}
+
+.form-container-v2 h2 {
+    text-align: center;
+    color: #343a40;
+    margin-bottom: 30px;
+    font-weight: 600;
+}
+
+/* Champs de formulaire */
+.form-covoiturage .form-control {
+    border: 1px solid #ced4da;
+    border-radius: 6px;
+    padding: 10px 15px;
+}
+
+.form-covoiturage .form-control:focus {
+    border-color: #ffb74d;
+    box-shadow: 0 0 0 0.2rem rgba(255, 183, 77, 0.25);
+}
+
+/* Boutons */
+.btn-primary {
+    background-color: #ffb74d !important;
+    border-color: #ffb74d !important;
+}
+
+.btn-primary:hover {
+    background-color: #ffa726 !important;
+    border-color: #ffa726 !important;
+}
+
+.btn-secondary {
+    background-color: #81c784 !important;
+    border-color: #81c784 !important;
+    color: white !important;
+}
+
+.btn-secondary:hover {
+    background-color: #68b06b !important;
+    border-color: #68b06b !important;
+}
+
+/* =========================================== */
+/* RÉSULTATS DE RECHERCHE                      */
+/* =========================================== */
+
+#search-results-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Conteneur des résultats Ajax */
+.ajax-results-container {
+    margin-top: 30px;
+}
+
+/* Cartes de voyage */
+.voyage-card {
+    border: 2px solid #e0e0e0;
+    border-left: 4px solid #81c784;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    background: white;
+    transition: all 0.3s ease;
+}
+
+.voyage-card:hover {
+    border-color: #81c784;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transform: translateY(-2px);
+}
+
+.voyage-card.complet {
+    border-left-color: #dc3545;
+}
+
+.voyage-card .card-header {
+    background-color: #f8f9fa;
+    border-bottom: 1px solid #e0e0e0;
+    padding: 15px 20px;
+}
+
+.voyage-card .card-body {
+    padding: 20px;
+}
+
+.voyage-card .card-footer {
+    background-color: #f8f9fa;
+    border-top: 1px solid #e0e0e0;
+    padding: 15px 20px;
+}
+
+/* Badges */
+.badge-success {
+    background-color: #81c784 !important;
+    color: white !important;
+}
+
+.badge-danger {
+    background-color: #dc3545 !important;
+    color: white !important;
+}
+
+.badge-warning {
+    background-color: #ffb74d !important;
+    color: #212529 !important;
+}
+
+/* =========================================== */
+/* NOTIFICATIONS                               */
+/* =========================================== */
+/* rajout suite a modif */
+#ajax-notification {
+    border-radius: 8px;
+    border: 1px solid rgba(0,0,0,0.1);
+    font-size: 1.1rem;
+}
+/* fin modif*/
+
+#notification-banner {
+    position: fixed;
+    top: 70px; /* Sous la navbar fixe */
+    left: 0;
+    right: 0;
+    z-index: 10000;
+    padding: 15px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    display: none;
+}
+
+.notification-success {
+    background-color: #28a745;
+    color: white;
+}
+
+.notification-error {
+    background-color: #dc3545;
+    color: white;
+}
+
+.notification-info {
+    background-color: #17a2b8;
+    color: white;
+}
+
+.notification-warning {
+    background-color: #ffc107;
+    color: #212529;
+}
+
+/* =========================================== */
+/* AUTOCOMPLÉTION                              */
+/* =========================================== */
+
+.autocomplete-suggestions {
+    position: absolute;
+    z-index: 9999;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 0 0 4px 4px;
+    max-height: 200px;
+    overflow-y: auto;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.autocomplete-suggestion {
+    padding: 8px 12px;
+    cursor: pointer;
+    border-bottom: 1px solid #f0f0f0;
+    font-size: 14px;
+}
+
+.autocomplete-suggestion:hover {
+    background-color: #f8f9fa;
+}
+
+.autocomplete-suggestion:last-child {
+    border-bottom: none;
+}
+
+/* =========================================== */
+/* UTILITAIRES                                 */
+/* =========================================== */
+
+.spinner-border-sm {
+    width: 1rem;
+    height: 1rem;
+    margin-right: 5px;
+}
+
+/* Messages d'erreur */
+.is-invalid {
+    border-color: #dc3545 !important;
+}
+
+.invalid-feedback {
+    display: block;
+    color: #dc3545;
+    font-size: 0.875em;
+    margin-top: 0.25rem;
+}
+
+/* Alertes */
+.alert {
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.alert-success {
+    background-color: #d4edda;
+    border-color: #c3e6cb;
+    color: #155724;
+}
+
+.alert-warning {
+    background-color: #fff3cd;
+    border-color: #ffeaa7;
+    color: #856404;
+}
+
+.alert-danger {
+    background-color: #f8d7da;
+    border-color: #f5c6cb;
+    color: #721c24;
+}
+
+.alert-info {
+    background-color: #d1ecf1;
+    border-color: #bee5eb;
+    color: #0c5460;
+}
+/* =========================================== */
+/* PAGE MES VOYAGES                           */
+/* =========================================== */
+.voyage-mes-voyages {
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    min-height: calc(100vh - 120px);
+    padding: 40px 0;
+}
+
+/* On cible .card UNIQUEMENT à l'intérieur de .voyage-mes-voyages 
+   pour ne pas modifier le design des autres pages */
+.voyage-mes-voyages .card {
+    border: 2px solid #81c784 !important;
+    border-radius: 12px;
+    transition: transform 0.3s ease;
+}
+
+.voyage-mes-voyages .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+
+/* =========================================== */
+/* RESPONSIVE DESIGN                           */
+/* =========================================== */
+
+@media (max-width: 768px) {
+    /* Ajustements mobile */
+    body {
+        padding-top: 56px;
+    }
+    
+    #notification-banner {
+        top: 56px;
+    }
+    
+    .illustration-covoiturage-header {
+        height: 180px;
+        margin: 0 auto 10px;
+    }
+    
+    .form-container-v2 {
+        padding: 20px;
+        margin-top: 10px;
+    }
+    
+    /* Navigation mobile */
+    .navbar-nav {
+        flex-direction: column;
+        width: 100%;
+    }
+    
+    .navbar-nav.ms-auto {
+        margin-left: 0 !important;
+    }
+    
+    /* Formulaire en colonne sur mobile */
+    .form-row .form-group {
+        margin-bottom: 15px;
+    }
+    
+    /* Cartes en pleine largeur sur mobile */
+    .voyage-card {
+        margin-bottom: 15px;
+    }
+    
+    /* Ajustement du padding */
+    main > .container {
+        padding: 15px 10px;
+    }
+}
+
+@media (max-width: 576px) {
+    .form-container-v2 {
+        padding: 15px;
+    }
+    
+    .voyage-card .card-body,
+    .voyage-card .card-header,
+    .voyage-card .card-footer {
+        padding: 15px;
+    }
+}
+
+/* =========================================== */
+/* ANIMATIONS                                  */
+/* =========================================== */
+
+@keyframes fadeIn {
+    from { 
+        opacity: 0; 
+        transform: translateY(20px); 
+    }
+    to { 
+        opacity: 1; 
+        transform: translateY(0); 
+    }
+}
+
+.fade-in {
+    animation: fadeIn 0.8s ease-out;
+}
+
+@keyframes slideDown {
+    from {
+        transform: translateY(-100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateY(0);
+        opacity: 1;
+    }
+    to {
+        transform: translateY(-100%);
+        opacity: 0;
+    }
+}
